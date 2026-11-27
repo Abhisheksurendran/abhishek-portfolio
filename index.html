@@ -1,819 +1,677 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Abhishek S - DevOps and Cloud Engineering Portfolio">
-
-    <title>Aspiring DevOps & Cloud Engineer</title>
-
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#d7d7d7">
+    <meta name="description" content="Abhishek S — DevOps and Cloud Engineering portfolio. Explore my infrastructure, automation and Kubernetes projects.">
+    <title>Abhishek S | DevOps & Cloud Engineer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-          rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- ================= NAVBAR ================= -->
+    <div class="page-grid" aria-hidden="true"></div>
 
-<header class="navbar">
+    <div class="scroll-progress" aria-hidden="true">
+        <span class="scroll-progress-line"></span>
+        <span class="scroll-progress-dot"></span>
+    </div>
 
-    <div class="container nav-container">
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="#home" aria-label="Abhishek home">AS<span>.</span></a>
 
-        <div class="logo">
-            <span>&lt;</span>Abhishek<span>/&gt;</span>
-        </div>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <ul class="nav-links">
+                <li><a href="#introduction">About me</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a class="nav-resume" href="assets/abhishek-resume.pdf" target="_blank" rel="noopener noreferrer" download>Download Resume ↓</a></li>
+            </ul>
         </nav>
-
-    </div>
-
-</header>
-
-
-<!-- ================= HERO ================= -->
-
-<section id="home" class="hero">
-
-    <div class="container hero-container">
-
-        <div class="hero-content">
-
-            <p class="terminal-text">
-                <span>$</span> whoami
-            </p>
-
-            <h1>
-                Hi, I'm <span>Abhishek S</span>
-            </h1>
-
-            <h2>
-                Aspiring DevOps & Cloud Engineer
-            </h2>
-
-            <p class="hero-description">
-                I am building my career in DevOps and Cloud Engineering,
-                with professional experience in Amazon and Cognizant,
-                and a strong interest in cloud infrastructure,
-                automation, CI/CD and scalable systems.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#experience" class="btn primary-btn">
-                    View Experience
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="terminal-window">
-
-            <div class="terminal-header">
-
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-
-            </div>
-
-            <div class="terminal-body">
-
-                <p>
-                    <span class="green">$</span>
-                    cat about-me.txt
-                </p>
-
-                <p>
-                    Name:
-                    <span>Abhishek S</span>
-                </p>
-
-                <p>
-                    Role:
-                    <span>DevOps / Cloud Engineer</span>
-                </p>
-
-                <p>
-                    Experience:
-                    <span>2+ Years</span>
-                </p>
-
-                <p>
-                    Cloud:
-                    <span>AWS</span>
-                </p>
-
-                <p>
-                    OS:
-                    <span>Linux</span>
-                </p>
-
-                <p>
-                    CI/CD:
-                    <span>GitHub Actions</span>
-                </p>
-
-                <p>
-                    Status:
-                    <span class="available">
-                        Open to Opportunities
-                    </span>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= ABOUT ================= -->
-
-<section id="about" class="section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <p class="section-number">01. About Me</p>
-
-            <h2>Building towards <span>DevOps & Cloud</span></h2>
-
-        </div>
-
-
-        <div class="about-grid">
-
-            <div class="about-text">
-
-                <p>
-                    I am Abhishek S, a technology professional with
-                    experience in operations, transaction risk management,
-                    process management and client-focused environments.
-                </p>
-
-                <p>
-                    I previously worked at Amazon in Transaction Risk
-                    Management as a Process Executive, where I gained
-                    experience working with operational processes,
-                    investigation and risk-related workflows.
-                </p>
-
-                <p>
-                    Most recently, I worked as a Senior Process Executive
-                    at Cognizant for a Google client. This experience
-                    strengthened my ability to work in structured,
-                    process-driven and technology-focused environments.
-                </p>
-
-                <p>
-                    I am now actively seeking opportunities in
-                    <strong>DevOps and Cloud Engineering</strong>,
-                    where I can apply my knowledge of Linux, AWS,
-                    Git, Docker, Kubernetes, Terraform, Ansible and CI/CD.
-                </p>
-
-            </div>
-
-
-            <div class="about-card">
-
-                <div class="info-row">
-                    <span>Name</span>
-                    <strong>Abhishek S</strong>
-                </div>
-
-                <div class="info-row">
-                    <span>Date of Birth</span>
-                    <strong>03 January 2000</strong>
-                </div>
-
-                <div class="info-row">
-                    <span>Experience</span>
-                    <strong>2+ Years</strong>
-                </div>
-
-                <div class="info-row">
-                    <span>Career Focus</span>
-                    <strong>DevOps / Cloud</strong>
-                </div>
-
-                <div class="info-row">
-                    <span>Availability</span>
-                    <strong class="available">
-                        Open to Work
-                    </strong>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= EXPERIENCE ================= -->
-
-<section id="experience" class="section dark-section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <p class="section-number">02. Experience</p>
-
-            <h2>Professional <span>Experience</span></h2>
-
-        </div>
-
-
-        <div class="timeline">
-
-
-            <!-- AMAZON -->
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="experience-card">
-
-                    <div class="experience-header">
-
-                        <div>
-
-                            <p class="company">
-                                Amazon
-                            </p>
-
-                            <h3>
-                                Process Executive
-                            </h3>
-
-                            <p class="role">
-                                Transaction Risk Management
-                            </p>
-
-                        </div>
-
-                        <span class="duration">
-                            1 Year 3 Months
-                        </span>
-
-                    </div>
-
-
-                    <ul>
-
-                        <li>
-                            Worked in Transaction Risk Management
-                            processes and operational workflows.
-                        </li>
-
-                        <li>
-                            Investigated transactions and followed
-                            risk-management procedures.
-                        </li>
-
-                        <li>
-                            Worked with process guidelines,
-                            quality standards and productivity targets.
-                        </li>
-
-                        <li>
-                            Developed strong analytical and
-                            problem-solving skills.
-                        </li>
-
-                        <li>
-                            Worked effectively in a structured,
-                            high-volume operational environment.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
-
-
-            <!-- COGNIZANT -->
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="experience-card">
-
-                    <div class="experience-header">
-
-                        <div>
-
-                            <p class="company">
-                                Cognizant
-                            </p>
-
-                            <h3>
-                                Senior Process Executive
-                            </h3>
-
-                            <p class="role">
-                                Client: Google
-                            </p>
-
-                        </div>
-
-                        <span class="duration">
-                            1 Year 2 Months
-                        </span>
-
-                    </div>
-
-
-                    <ul>
-
-                        <li>
-                            Worked as a Senior Process Executive
-                            supporting a Google client.
-                        </li>
-
-                        <li>
-                            Managed process-driven tasks while
-                            maintaining quality and productivity standards.
-                        </li>
-
-                        <li>
-                            Worked with structured workflows,
-                            operational procedures and client requirements.
-                        </li>
-
-                        <li>
-                            Collaborated with team members to
-                            resolve operational issues efficiently.
-                        </li>
-
-                        <li>
-                            Developed stronger ownership,
-                            communication and problem-solving abilities.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= SKILLS ================= -->
-
-<section id="skills" class="section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <p class="section-number">03. Skills</p>
-
-            <h2>DevOps & <span>Cloud Toolkit</span></h2>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    ☁
-                </div>
-
-                <h3>AWS</h3>
-
-                <p>
-                    EC2, S3, IAM, VPC, Security Groups,
-                    EBS, EFS, ELB, ASG, Route 53 and AWS CLI
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    ◉
-                </div>
-
-                <h3>Linux</h3>
-
-                <p>
-                    Linux administration, file management,
-                    permissions, processes, networking and shell commands
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    &lt;/&gt;
-                </div>
-
-                <h3>Git & GitHub</h3>
-
-                <p>
-                    Git workflow, branching, merging,
-                    rebasing, cherry-pick and GitHub
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    ◈
-                </div>
-
-                <h3>Docker</h3>
-
-                <p>
-                    Containerization, Docker images,
-                    containers, registries and deployments
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    K8
-                </div>
-
-                <h3>Kubernetes</h3>
-
-                <p>
-                    Pods, Deployments, Services,
-                    Ingress, Secrets and Namespaces
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    TF
-                </div>
-
-                <h3>Terraform</h3>
-
-                <p>
-                    Infrastructure as Code,
-                    variables, data sources and AWS infrastructure
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    AN
-                </div>
-
-                <h3>Ansible</h3>
-
-                <p>
-                    Automation, Ad-hoc commands,
-                    Playbooks and configuration management
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    CI
-                </div>
-
-                <h3>CI/CD</h3>
-
-                <p>
-                    GitHub Actions, automated builds,
-                    deployment workflows and automation
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= PROJECTS ================= -->
-
-<section id="projects" class="section dark-section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <p class="section-number">04. Projects</p>
-
-            <h2>Hands-on <span>DevOps Projects</span></h2>
-
-        </div>
-
-
-        <div class="projects-grid">
-
-
-            <div class="project-card">
-
-                <div class="project-top">
-
-                    <span class="folder">
-                        📁
-                    </span>
-
-                    <span class="project-code">
-                        AWS
-                    </span>
-
-                </div>
-
-                <h3>
-                    AWS EC2 Website Deployment
-                </h3>
-
-                <p>
-                    Deployed a static website on an Ubuntu
-                    EC2 instance using Nginx and configured
-                    network access through AWS Security Groups.
-                </p>
-
-                <div class="tech-list">
-
-                    <span>AWS EC2</span>
-                    <span>Linux</span>
-                    <span>Nginx</span>
-                    <span>Git</span>
-
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-top">
-
-                    <span class="folder">
-                        📁
-                    </span>
-
-                    <span class="project-code">
-                        CI/CD
-                    </span>
-
-                </div>
-
-                <h3>
-                    Automated Deployment Pipeline
-                </h3>
-
-                <p>
-                    Created a GitHub Actions workflow to
-                    automatically deploy website changes
-                    to an AWS EC2 server.
-                </p>
-
-                <div class="tech-list">
-
-                    <span>GitHub</span>
-                    <span>Actions</span>
-                    <span>SSH</span>
-                    <span>AWS</span>
-
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-top">
-
-                    <span class="folder">
-                        📁
-                    </span>
-
-                    <span class="project-code">
-                        LINUX
-                    </span>
-
-                </div>
-
-                <h3>
-                    Linux Shell Automation
-                </h3>
-
-                <p>
-                    Built shell scripts for system monitoring,
-                    disk usage checks, backups and AWS
-                    resource tracking.
-                </p>
-
-                <div class="tech-list">
-
-                    <span>Bash</span>
-                    <span>Linux</span>
-                    <span>AWS CLI</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= CAREER ================= -->
-
-<section class="career-section">
-
-    <div class="container career-container">
-
-        <p class="section-number">
-            05. Career Objective
-        </p>
-
-        <h2>
-            Ready to build, automate and learn.
-        </h2>
-
-        <p>
-            I am currently seeking an opportunity in
-            <strong>DevOps / Cloud Engineering</strong>
-            where I can contribute to real-world infrastructure,
-            automation and deployment projects while continuously
-            developing my technical skills.
-        </p>
-
-        <a href="#contact" class="btn primary-btn">
-            Let's Connect
-        </a>
-
-    </div>
-
-</section>
-
-
-<!-- ================= CONTACT ================= -->
-
-<section id="contact" class="section">
-
-    <div class="container contact-container">
-
-        <div class="section-title center">
-
-            <p class="section-number">
-                06. Contact
-            </p>
-
-            <h2>
-                Let's <span>Connect</span>
-            </h2>
-
-            <p>
-                I am open to discussing DevOps,
-                Cloud Engineering and technology opportunities.
-            </p>
-
-        </div>
-
-
-        <div class="contact-card">
-
-            <div class="contact-item">
-
-                <span>✉</span>
-
-                <div>
-
-                    <small>Email</small>
-
-                    <a href="mailto:abhisheksurendran2000@gmail.com">
-                        abhisheksurendran2000@gmail.com
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="contact-item">
-
-                <span>◉</span>
-
-                <div>
-
-                    <small>Career Focus</small>
-
-                    <p>
-                        DevOps / Cloud Engineering
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero editorial dark-section" id="home">
+            <div class="hero-background diag diag-hero"></div>
+
+            <div class="hero-inner">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow light-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        DEVOPS & CLOUD ENGINEERING
                     </p>
 
-                </div>
+                    <p class="hero-kicker">Hello, I'm</p>
+                    <h1>Abhishek <span>S.</span></h1>
 
-            </div>
 
-
-            <div class="contact-item">
-
-                <span>⌘</span>
-
-                <div>
-
-                    <small>Availability</small>
-
-                    <p>
-                        Open to Job Opportunities
+                    <p class="hero-description">
+                        DevOps and Cloud Engineering enthusiast focused on
+                        automation, containerisation, Kubernetes and building
+                        reliable cloud-native infrastructure.
                     </p>
 
+                    <div class="hero-actions">
+                        <a href="#projects" class="accent-cta">
+                            View Projects <span class="cta-arrow">↗</span>
+                        </a>
+                        <a href="#contact" class="text-link">
+                            Get in Touch <span class="cta-arrow">↗</span>
+                        </a>
+                        <span class="open-to-work">
+                            <span class="open-to-work-dot"></span>
+                            OPEN TO WORK
+                        </span>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/Abhisheksurendran" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 14 3.5a13.5 13.5 0 0 0-7 0C3.5 1.2 2.3 1.5 2.3 1.5a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 .8 8.7c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 6 18.1V22"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhishek-s-20a66b223/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM2 9h4v13H2zM10 9h4v2a4.5 4.5 0 0 1 4-2.2c4 0 4 3 4 6.5V22h-4v-6c0-1.5 0-3-2-3s-2 1.5-2 3v6h-4z"/></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:abhisheksurendran2000@gmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+                            <span>Email</span>
+                        </a>
+                    </div>
                 </div>
 
+                <div class="hero-visual reveal reveal-delay-2">
+                    <div class="portrait-frame">
+                        <img src="assets/abhishek.jpg" alt="Portrait of Abhishek Surendran">
+                        <div class="portrait-overlay"></div>
+                        <span class="portrait-index">AS / 2000</span>
+                    </div>
+
+                    <div class="floating-label label-top">
+                        <span class="live-dot"></span>
+                        Building & learning
+                    </div>
+
+                    <div class="floating-label label-bottom">
+                        <span class="label-symbol">⌘</span>
+                        Infrastructure · Automation
+                    </div>
+
+                    <div class="hero-image-caption">
+                        <span>BASED IN INDIA</span>
+                        <span>AVAILABLE FOR IMMEDIATE JOINING</span>
+                    </div>
+                </div>
             </div>
 
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="container">
-
-        <p>
-            Designed & Built by
-            <strong>Abhishek S</strong>
-        </p>
-
-        <p class="footer-code">
-            &lt;/&gt; DevOps • Cloud • Automation
-        </p>
-
-    </div>
-
-</footer>
+            <div class="hero-bottom">
+                <span>01 — 05</span>
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </div>
+        </section>
 
 
-<script src="script.js"></script>
+        <!-- 01 INTRODUCTION -->
+        <section class="editorial light-section section-anchor" id="introduction">
 
+            <div class="section-shell">
+                <div class="section-heading reveal">
+                    <p class="eyebrow"><span class="eyebrow-line"></span>ABOUT ME</p>
+                    <h2>Operations beyond<br>the <span>code.</span></h2>
+                </div>
+
+                <div class="intro-layout">
+                    <div class="intro-main reveal">
+                        <p class="intro-lead">
+                            From operational problem-solving to building
+                            cloud-native systems, I'm working towards
+                            engineering infrastructure that is reliable,
+                            repeatable and scalable.
+                        </p>
+
+                        <p>
+                            I hold a Bachelor's degree in Computer Science and
+                            bring professional experience from Amazon and
+                            Cognizant. My career transition into DevOps is
+                            driven by a practical interest in Linux, automation,
+                            cloud infrastructure and application deployment.
+                        </p>
+
+                        <p>
+                            I learn by building. My hands-on work includes
+                            containerising Spring Boot microservices, deploying
+                            workloads on Kubernetes, configuring application
+                            routing and developing Python tools to inspect
+                            Kubernetes cluster health.
+                        </p>
+
+                        <a class="repo-link" href="assets/abhishek-resume.pdf" target="_blank">
+                            VIEW MY RESUME <span class="repo-arrow">↗</span>
+                        </a>
+                    </div>
+
+                    <div class="intro-capabilities">
+                        <article class="capability reveal">
+                            <span class="capability-number">01</span>
+                            <div>
+                                <h3>Cloud & Infrastructure</h3>
+                                <p>AWS, Linux, Terraform and Ansible — building and managing infrastructure.</p>
+                            </div>
+                            <span class="capability-arrow">↗</span>
+                        </article>
+
+                        <article class="capability reveal reveal-delay-1">
+                            <span class="capability-number">02</span>
+                            <div>
+                                <h3>Containers & Orchestration</h3>
+                                <p>Docker, Kubernetes and microservices — packaging and deploying applications.</p>
+                            </div>
+                            <span class="capability-arrow">↗</span>
+                        </article>
+
+                        <article class="capability reveal reveal-delay-2">
+                            <span class="capability-number">03</span>
+                            <div>
+                                <h3>Automation & Delivery</h3>
+                                <p>Git, Jenkins, Python and scripting — improving repeatability and delivery workflows.</p>
+                            </div>
+                            <span class="capability-arrow">↗</span>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="intro-bottom reveal">
+                    <span>COMPUTER SCIENCE GRADUATE</span>
+                    <span>DEVOPS ENGINEERING</span>
+                    <span>CONTINUOUS LEARNING</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 02 EXPERIENCE -->
+        <section class="editorial dark-section section-anchor" id="experience">
+            <div class="section-background diag diag-experience"></div>
+
+            <div class="section-shell">
+                <div class="section-heading reveal">
+                    <p class="eyebrow light-eyebrow"><span class="eyebrow-line"></span>EXPERIENCE</p>
+                    <h2>Built through<br>real-world <span>practice.</span></h2>
+                </div>
+
+                <p class="section-intro reveal">
+                    Professional experience, technical learning and the
+                    transition towards cloud and DevOps engineering.
+                </p>
+
+                <div class="experience-list">
+
+                    <article class="experience-item reveal">
+                        <div class="experience-date">
+                            <span>2025 — 2026</span>
+                            <span>01 / 03</span>
+                        </div>
+                        <div class="experience-content">
+                            <p class="experience-type">PROFESSIONAL EXPERIENCE</p>
+                            <h3>Senior Process Executive – DATA</h3>
+                            <div class="company-heading">
+                                <svg class="company-icon cognizant-icon" viewBox="0 0 40 40" role="img" aria-label="Cognizant logo">
+                                    <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3"/>
+                                    <path d="M25 13a9 9 0 1 0 0 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                                </svg>
+                                <h4>Cognizant Technology Solutions</h4>
+                            </div>
+                            <p class="experience-client">Google client project · May 2025 – July 2026</p>
+                            <ul>
+                                <li>Handled data-focused operational workflows while following defined quality and process requirements.</li>
+                                <li>Worked with performance metrics, case reviews and operational targets.</li>
+                                <li>Collaborated with team members to resolve cases and maintain process accuracy.</li>
+                            </ul>
+                        </div>
+                        <div class="experience-tag">OPERATIONS</div>
+                    </article>
+
+                    <article class="experience-item reveal">
+                        <div class="experience-date">
+                            <span>2024 — 2025</span>
+                            <span>02 / 03</span>
+                        </div>
+                        <div class="experience-content">
+                            <p class="experience-type">PROFESSIONAL EXPERIENCE</p>
+                            <h3>Process Executive – Investigation Associate</h3>
+                            <div class="company-heading">
+                                <svg class="company-icon amazon-icon" viewBox="0 0 48 32" role="img" aria-label="Amazon logo">
+                                    <text x="2" y="21" font-size="20" font-family="Arial, sans-serif" font-weight="bold" fill="currentColor">a</text>
+                                    <path d="M5 25 Q22 34 40 23 M35 21 L41 23 L37 28" fill="none" stroke="#ff9900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <h4>Amazon Development Centre India</h4>
+                            </div>
+                            <p class="experience-client">February 2024 – May 2025</p>
+                            <ul>
+                                <li>Investigated potential policy violations, suspicious account activity and risk-related cases.</li>
+                                <li>Analysed information to identify patterns, anomalies and potential risks.</li>
+                                <li>Maintained investigation quality and accuracy while following internal policies.</li>
+                            </ul>
+                        </div>
+                        <div class="experience-tag">INVESTIGATIONS</div>
+                    </article>
+
+                    <article class="experience-item reveal">
+                        <div class="experience-date">
+                            <span>2026</span>
+                            <span>03 / 03</span>
+                        </div>
+                        <div class="experience-content">
+                            <p class="experience-type">TECHNICAL TRAINING</p>
+                            <h3>DevOps Engineering</h3>
+                            <h4>Techmindz</h4>
+                            <p class="experience-client">July 2026 – November 2026</p>
+                            <ul>
+                                <li>Developed practical knowledge of Linux, Git, Docker, Kubernetes and CI/CD workflows.</li>
+                                <li>Worked with AWS, Terraform, Ansible and monitoring tools through hands-on exercises.</li>
+                                <li>Applied DevOps concepts through infrastructure and microservices projects.</li>
+                            </ul>
+                        </div>
+                        <div class="experience-tag">DEVOPS</div>
+                    </article>
+
+                </div>
+
+                <div class="experience-education reveal">
+                    <div>
+                        <p class="eyebrow light-eyebrow">EDUCATION</p>
+                        <h3>BSc Computer Science</h3>
+                        <p>IHRD College of Applied Science · University of Calicut</p>
+                    </div>
+                    <span>2019 — 2021</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 03 SKILLS -->
+        <section class="editorial light-section section-anchor" id="skills">
+
+            <div class="section-shell">
+                <div class="section-heading reveal">
+                    <p class="eyebrow"><span class="eyebrow-line"></span>SKILLS</p>
+                    <h2>The tools behind<br>reliable <span>systems.</span></h2>
+                </div>
+
+                <p class="section-intro reveal">
+                    Technologies and tools I've been learning and applying
+                    through labs, technical exercises and personal projects.
+                </p>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">01</span>
+                        <span class="skill-icon">⌘</span>
+                        <h3>Operating Systems</h3>
+                        <p>Working with command-line environments and system administration.</p>
+                        <div class="skill-tags"><span>Linux</span><span>Ubuntu</span><span>Bash</span></div>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-1">
+                        <span class="skill-number">02</span>
+                        <span class="skill-icon">⑂</span>
+                        <h3>Version Control</h3>
+                        <p>Source control, collaboration and repository management.</p>
+                        <div class="skill-tags"><span>Git</span><span>GitHub</span></div>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-2">
+                        <span class="skill-number">03</span>
+                        <span class="skill-icon">▣</span>
+                        <h3>Containers</h3>
+                        <p>Building container images and running application workloads.</p>
+                        <div class="skill-tags"><span>Docker</span><span>Dockerfiles</span></div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">04</span>
+                        <span class="skill-icon">☸</span>
+                        <h3>Orchestration</h3>
+                        <p>Deployments, services, routing and Kubernetes resources.</p>
+                        <div class="skill-tags"><span>Kubernetes</span><span>Minikube</span><span>Helm</span></div>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-1">
+                        <span class="skill-number">05</span>
+                        <span class="skill-icon">☁</span>
+                        <h3>Cloud</h3>
+                        <p>Cloud infrastructure, virtual machines and AWS services.</p>
+                        <div class="skill-tags"><span>AWS</span><span>EC2</span><span>S3</span><span>VPC</span></div>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-2">
+                        <span class="skill-number">06</span>
+                        <span class="skill-icon">⌘</span>
+                        <h3>Infrastructure as Code</h3>
+                        <p>Defining infrastructure and automating configuration tasks.</p>
+                        <div class="skill-tags"><span>Terraform</span><span>Ansible</span></div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">07</span>
+                        <span class="skill-icon">↻</span>
+                        <h3>CI/CD</h3>
+                        <p>Learning automated build, test and deployment workflows.</p>
+                        <div class="skill-tags"><span>Jenkins</span><span>GitHub Actions</span></div>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-1">
+                        <span class="skill-number">08</span>
+                        <span class="skill-icon">◉</span>
+                        <h3>Monitoring</h3>
+                        <p>Exploring metrics, dashboards and infrastructure observability.</p>
+                        <div class="skill-tags"><span>Prometheus</span><span>Grafana</span></div>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-2">
+                        <span class="skill-number">09</span>
+                        <span class="skill-icon">⌨</span>
+                        <h3>Programming & Data</h3>
+                        <p>Using programming and data tools for automation and analysis.</p>
+                        <div class="skill-tags"><span>Python</span><span>SQL</span><span>YAML</span></div>
+                    </article>
+
+                </div>
+
+                <div class="skills-footnote reveal">
+                    <span class="live-dot"></span>
+                    <p>Skills are continuously developed through hands-on labs and project implementation.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 04 PROJECTS -->
+        <section class="editorial dark-section section-anchor" id="projects">
+            <div class="section-background diag diag-projects"></div>
+
+            <div class="section-shell">
+                <div class="section-heading reveal">
+                    <p class="eyebrow light-eyebrow"><span class="eyebrow-line"></span>PROJECTS</p>
+                    <h2>From commit<br>to <span>production.</span></h2>
+                </div>
+
+                <p class="section-intro reveal">
+                    Practical work exploring application deployment,
+                    infrastructure automation and Kubernetes operations.
+                </p>
+
+
+                <!-- PROJECT 01 -->
+                <article class="project-card reveal">
+                    <div class="project-visual">
+                        <div class="project-visual-heading">
+                            <span>PROJECT / 01</span>
+                            <span class="live-dot"></span>
+                        </div>
+
+                        <div class="architecture-diagram">
+                            <svg viewBox="0 0 520 370" role="img" aria-label="Architecture diagram showing four Spring Boot microservices deployed on Kubernetes behind an Envoy Gateway">
+                                <defs>
+                                    <marker id="arrow-red" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+                                        <path d="M0 0 L6 3 L0 6" fill="none" stroke="#c81e2b" stroke-width="1.2"/>
+                                    </marker>
+                                </defs>
+
+                                <rect class="diagram-box" x="165" y="12" width="190" height="48" rx="2"/>
+                                <text class="diagram-label" x="260" y="32" text-anchor="middle">CLIENT REQUEST</text>
+                                <text class="diagram-sub" x="260" y="47" text-anchor="middle">HTTP / API</text>
+
+                                <path class="diagram-path" d="M260 60 V95" marker-end="url(#arrow-red)"/>
+                                <path class="flow-pulse" d="M260 60 V95"/>
+
+                                <rect class="diagram-box diagram-highlight" x="165" y="100" width="190" height="55" rx="2"/>
+                                <text class="diagram-label" x="260" y="123" text-anchor="middle">ENVOY GATEWAY</text>
+                                <text class="diagram-sub" x="260" y="139" text-anchor="middle">HTTP ROUTING</text>
+
+                                <path class="diagram-path" d="M260 155 V183 H75 V210 M260 183 V210 M260 183 H445 V210" fill="none"/>
+                                <path class="flow-pulse" d="M260 155 V183 H75 V210 M260 183 V210 M260 183 H445 V210"/>
+
+                                <rect class="diagram-box" x="15" y="215" width="120" height="55" rx="2"/>
+                                <text class="diagram-label" x="75" y="238" text-anchor="middle">USER</text>
+                                <text class="diagram-sub" x="75" y="253" text-anchor="middle">SERVICE</text>
+
+                                <rect class="diagram-box" x="140" y="215" width="120" height="55" rx="2"/>
+                                <text class="diagram-label" x="200" y="238" text-anchor="middle">PRODUCT</text>
+                                <text class="diagram-sub" x="200" y="253" text-anchor="middle">SERVICE</text>
+
+                                <rect class="diagram-box" x="265" y="215" width="120" height="55" rx="2"/>
+                                <text class="diagram-label" x="325" y="238" text-anchor="middle">ORDER</text>
+                                <text class="diagram-sub" x="325" y="253" text-anchor="middle">SERVICE</text>
+
+                                <rect class="diagram-box" x="390" y="215" width="120" height="55" rx="2"/>
+                                <text class="diagram-label" x="450" y="238" text-anchor="middle">PAYMENT</text>
+                                <text class="diagram-sub" x="450" y="253" text-anchor="middle">SERVICE</text>
+
+                                <path class="diagram-path" d="M75 270 V294 H450 V270 M200 270 V294 M325 270 V294"/>
+                                <rect class="diagram-box diagram-muted" x="120" y="310" width="280" height="43" rx="2"/>
+                                <text class="diagram-label" x="260" y="328" text-anchor="middle">KUBERNETES / MINIKUBE</text>
+                                <text class="diagram-sub" x="260" y="342" text-anchor="middle">CONTAINER ORCHESTRATION</text>
+                            </svg>
+                        </div>
+
+                        <div class="diagram-legend">
+                            <span><i></i> REQUEST FLOW</span>
+                            <span>SPRING BOOT · DOCKER · K8S</span>
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-meta">
+                            <span>01 / MICROSERVICES</span>
+                            <span class="project-status">IMPLEMENTED</span>
+                        </div>
+
+                        <h3>Scalable Microservices Deployment Using DevOps</h3>
+
+                        <p class="project-summary">
+                            Refactoring an application architecture into
+                            independent services and deploying them through
+                            containerisation and Kubernetes.
+                        </p>
+
+                        <div class="project-description">
+                            <div>
+                                <h4>THE CHALLENGE</h4>
+                                <p>Deploy and manage independent application components while providing a consistent entry point for incoming HTTP requests.</p>
+                            </div>
+                            <div>
+                                <h4>THE IMPLEMENTATION</h4>
+                                <p>Developed four Spring Boot services — User, Product, Order and Payment. Built individual Docker images, deployed workloads on Minikube and configured Envoy Gateway with Gateway API HTTPRoutes for path-based routing.</p>
+                            </div>
+                            <div>
+                                <h4>THE OUTCOME</h4>
+                                <p>Successfully deployed the four services as Kubernetes workloads and configured gateway routing to reach the corresponding application services.</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Java 17</span><span>Spring Boot</span><span>Maven</span>
+                            <span>Docker</span><span>Kubernetes</span><span>Minikube</span>
+                            <span>Envoy Gateway</span><span>Helm</span><span>YAML</span>
+                        </div>
+
+                        <a class="repo-link" href="https://github.com/Abhisheksurendran/scalable-microservices-devops" target="_blank" rel="noopener noreferrer">
+                            EXPLORE REPOSITORY <span class="repo-arrow">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 02 -->
+                <article class="project-card reveal">
+                    <div class="project-visual">
+                        <div class="project-visual-heading">
+                            <span>PROJECT / 02</span>
+                            <span class="live-dot"></span>
+                        </div>
+
+                        <div class="architecture-diagram">
+                            <svg viewBox="0 0 520 370" role="img" aria-label="Architecture diagram showing a Python Kubernetes assistant inspecting cluster nodes and pods">
+                                <rect class="diagram-box" x="150" y="15" width="220" height="55" rx="2"/>
+                                <text class="diagram-label" x="260" y="38" text-anchor="middle">PYTHON AI ASSISTANT</text>
+                                <text class="diagram-sub" x="260" y="54" text-anchor="middle">CLUSTER INSPECTION</text>
+
+                                <path class="diagram-path" d="M260 70 V105" marker-end="url(#arrow-red)"/>
+                                <path class="flow-pulse" d="M260 70 V105"/>
+
+                                <rect class="diagram-box diagram-highlight" x="150" y="110" width="220" height="55" rx="2"/>
+                                <text class="diagram-label" x="260" y="133" text-anchor="middle">KUBERNETES PYTHON CLIENT</text>
+                                <text class="diagram-sub" x="260" y="149" text-anchor="middle">API COMMUNICATION</text>
+
+                                <path class="diagram-path" d="M260 165 V193 H85 V220 M260 193 V220 M260 193 H435 V220"/>
+                                <path class="flow-pulse" d="M260 165 V193 H85 V220 M260 193 V220 M260 193 H435 V220"/>
+
+                                <rect class="diagram-box" x="20" y="225" width="130" height="60" rx="2"/>
+                                <text class="diagram-label" x="85" y="249" text-anchor="middle">NODES</text>
+                                <text class="diagram-sub" x="85" y="265" text-anchor="middle">CLUSTER STATUS</text>
+
+                                <rect class="diagram-box" x="195" y="225" width="130" height="60" rx="2"/>
+                                <text class="diagram-label" x="260" y="249" text-anchor="middle">PODS</text>
+                                <text class="diagram-sub" x="260" y="265" text-anchor="middle">HEALTH / RESTARTS</text>
+
+                                <rect class="diagram-box" x="370" y="225" width="130" height="60" rx="2"/>
+                                <text class="diagram-label" x="435" y="249" text-anchor="middle">EVENTS</text>
+                                <text class="diagram-sub" x="435" y="265" text-anchor="middle">DIAGNOSTIC DATA</text>
+
+                                <path class="diagram-path" d="M85 285 V315 H435 V285 M260 285 V315"/>
+                                <rect class="diagram-box diagram-muted" x="120" y="320" width="280" height="40" rx="2"/>
+                                <text class="diagram-label" x="260" y="345" text-anchor="middle">HEALTH REPORT / ANALYSIS</text>
+                            </svg>
+                        </div>
+
+                        <div class="diagram-legend">
+                            <span><i></i> INSPECTION FLOW</span>
+                            <span>PYTHON · KUBERNETES API</span>
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-meta">
+                            <span>02 / KUBERNETES AUTOMATION</span>
+                            <span class="project-status status-implemented">IMPLEMENTED</span>
+                        </div>
+
+                        <h3>AI-Powered Kubernetes Assistant</h3>
+
+                        <p class="project-summary">
+                            Developed a Python-based Kubernetes assistant
+                            that connects to a cluster, inspects workloads
+                            and generates health reports to support cluster
+                            monitoring and troubleshooting.
+                        </p>
+
+                        <div class="project-description">
+                            <div>
+                                <h4>THE CHALLENGE</h4>
+                                <p>Kubernetes troubleshooting involves examining cluster resources, workload states and diagnostic information to understand application health.</p>
+                            </div>
+                            <div>
+                                <h4>THE IMPLEMENTATION</h4>
+                                <p>Developed a Python application using the Kubernetes Python Client to connect to a cluster, retrieve node and pod information across namespaces, inspect pod health and identify previous container restarts.</p>
+                            </div>
+                            <div>
+                                <h4>PROJECT OUTCOME</h4>
+                                <p>Established a working cluster inspection and health-reporting foundation, with a modular structure for expanding into event analysis, log-based troubleshooting, AI-assisted diagnosis and controlled remediation.</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Python</span><span>Kubernetes</span><span>Python Client</span>
+                            <span>PyYAML</span><span>Linux</span><span>Minikube</span>
+                        </div>
+
+                        <a class="repo-link" href="https://github.com/Abhisheksurendran/kubernetes-ai-assistant" target="_blank" rel="noopener noreferrer">
+                            EXPLORE REPOSITORY <span class="repo-arrow">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- 05 CONTACT -->
+        <section class="editorial light-section section-anchor" id="contact">
+
+            <div class="section-shell">
+                <div class="section-heading reveal">
+                    <p class="eyebrow"><span class="eyebrow-line"></span>CONTACT</p>
+                    <h2>Let's build something<br><span>reliable.</span></h2>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-main reveal">
+                        <p class="contact-lead">
+                            Interested in DevOps, cloud infrastructure,
+                            automation or engineering opportunities?
+                        </p>
+                        <p>
+                            I'm looking forward to connecting with people
+                            working on interesting technical challenges
+                            and opportunities to grow as a DevOps engineer.
+                        </p>
+
+                        <a class="contact-email" href="mailto:abhisheksurendran2000@gmail.com">
+                            abhisheksurendran2000@gmail.com <span>↗</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-links reveal reveal-delay-1">
+                        <a href="https://github.com/Abhisheksurendran" target="_blank" rel="noopener noreferrer">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 14 3.5a13.5 13.5 0 0 0-7 0C3.5 1.2 2.3 1.5 2.3 1.5a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 .8 8.7c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 6 18.1V22"/></svg><strong>GitHub</strong><span class="contact-arrow">↗</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhishek-s-20a66b223/" target="_blank" rel="noopener noreferrer">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM2 9h4v13H2zM10 9h4v2a4.5 4.5 0 0 1 4-2.2c4 0 4 3 4 6.5V22h-4v-6c0-1.5 0-3-2-3s-2 1.5-2 3v6h-4z"/></svg><strong>LinkedIn</strong><span class="contact-arrow">↗</span>
+                        </a>
+                        <a href="mailto:abhisheksurendran2000@gmail.com">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><strong>Email</strong><span class="contact-arrow">↗</span>
+                        </a>
+                        <a href="assets/abhishek-resume.pdf" target="_blank">
+                            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg><strong>Resume</strong><span class="contact-arrow">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-bottom reveal">
+                    <span><i class="live-dot"></i> OPEN TO DEVOPS / CLOUD OPPORTUNITIES</span>
+                    <span>INDIA · IST (UTC +5:30)</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <a class="logo" href="#home">AS<span>.</span></a>
+        <p>Designed & built with curiosity.</p>
+        <span>© <span id="current-year">2026</span> ABHISHEK S</span>
+        <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

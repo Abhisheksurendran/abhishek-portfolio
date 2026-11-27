@@ -1,0 +1,10 @@
+# Keep local backup files out of GitHub
+backup/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
